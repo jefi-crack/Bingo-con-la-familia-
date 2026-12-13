@@ -1,0 +1,7 @@
+{
+  "appId": "com.bingofamiliar.app",
+  "appName": "Bingo Familiar",
+  "webDir": "www",
+  "backgroundColor": "#1a1330",
+  "android": { "allowMixedContent": false }
+}
